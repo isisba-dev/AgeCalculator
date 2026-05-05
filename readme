@@ -1,0 +1,51 @@
+1. Definição do Escopo (O que será testado?)
+Serão avaliadas as principais funcionalidades da aplicação Age Calculator
+, incluindo a inserção da data de nascimento (dia, mês e ano), a 
+verificação dos campos obrigatórios, a validação de datas inválidas 
+(como 31/02), a identificação de datas futuras, o cálculo correto da idade
+(em anos, meses e dias) e a apresentação de mensagens de erro.
+
+2. Objetivo dos Testes (Por que estamos testando?)
+O propósito dos testes é assegurar que a aplicação realize o cálculo da 
+idade de forma correta, rejeite informações inválidas, apresente mensagens 
+de erro adequadas e opere corretamente em diferentes situações de uso.
+
+1. Definição do Escopo (O que será testado?)
+Serão analisadas as funcionalidades essenciais da aplicação Age Calculator,
+como o preenchimento da data de nascimento (dia, mês e ano), a verificação 
+de campos obrigatórios, a validação de datas incorretas (por exemplo, 31/02),
+a identificação de datas futuras, o cálculo preciso da idade (anos, meses e dias) 
+e a exibição adequada de mensagens de erro.
+
+2. Objetivo dos Testes (Por que estamos testando?)
+Os testes têm como finalidade garantir que a aplicação calcule a idade corretamente,
+bloqueie a inserção de dados inválidos, apresente mensagens de erro claras e funcione
+de maneira adequada em diferentes situações de uso.
+
+3. Abordagem dos Testes (Como os testes serão conduzidos?)
+A execução dos testes será realizada com o uso das seguintes tecnologias: ferramenta Cypress
+, framework Cucumber, linguagem Gherkin, focando em testes funcionais automatizados.
+
+4. Critérios de Aceitação (Quando o teste será considerado bem-sucedido?)
+Os testes serão considerados aprovados quando o cálculo da idade estiver correto, 
+o sistema impedir a inserção de datas inválidas e futuras, as mensagens de erro 
+forem exibidas corretamente e não ocorrerem falhas inesperadas na aplicação.
+
+5. Ambiente de Teste (Onde os testes serão executados?)
+Os testes serão executados no navegador Google Chrome, em sistema operacional Windows,
+utilizando as ferramentas Cypress e VS Code, com a aplicação rodando localmente (localhost).
+
+6. Casos de Teste (Quais cenários específicos serão validados?)
+
+Cenários válidos:
+
+Inserção de uma data de nascimento válida
+Cálculo correto da idade
+
+Cenários inválidos:
+
+Campos não preenchidos
+Dia inválido (ex: 32)
+Mês inválido (ex: 13)
+Data inexistente (ex: 31/02)
+Data futura
